@@ -14,3 +14,4 @@ we can do it
 나따위가무슨
 자신갖고얘기해
 1일1커밋 정신적 성장
+steady wins the race
