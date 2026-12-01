@@ -16,3 +16,5 @@ we can do it
 1일1커밋 정신적 성장
 steady wins the race
 꾸준함
+
+수고가 많은게 고생이 많은 것보다 낫다.
