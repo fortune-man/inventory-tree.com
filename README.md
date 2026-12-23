@@ -38,3 +38,4 @@ steady wins the race
 이걸 어떻게 완성하지
 ㅠㅠ
 경천애인
+노력을 지속하는가
