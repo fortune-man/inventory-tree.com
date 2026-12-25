@@ -39,3 +39,4 @@ steady wins the race
 ㅠㅠ
 경천애인
 노력을 지속하는가
+ㄴㅏ 무ㅓ하냐지금
